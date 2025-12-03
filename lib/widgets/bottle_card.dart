@@ -126,7 +126,7 @@ class _BottleCardState extends State<BottleCard> {
                               fontStyle: FontStyle.italic,
 
                               color: Colors.white,
-                              fontSize: 15,
+                              fontSize: 17,
                             ),
                           ),
                         ),
